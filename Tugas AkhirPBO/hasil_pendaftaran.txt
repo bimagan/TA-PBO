@@ -1,0 +1,34 @@
+bima | 2200018081 | LULUS (Reguler)
+tapasana | 2200018042 | LULUS (Beasiswa)
+ahmad syahri | 2200018080 | LULUS (Transfer)
+pangestu | 2200018142 | LULUS (Reguler)
+Nama   : bima
+NIM    : 2200018081
+Nilai  : 60.0
+Hasil  : Lulus (Reguler)
+------------------------
+Nama  : Rahmad Bima Syahputra
+NIM   : 2200018081
+Nilai : 90.0
+Hasil : Lulus (Reguler)
+-------------------------
+Nama  : tapasana
+NIM   : 2200018142
+Nilai : 50.0
+Hasil : TIDAK LULUS (Beasiswa)
+-------------------------
+Nama  : Rahmad Bima Syahputra
+NIM   : 2200018081
+Nilai : 90.0
+Hasil : Lulus (Reguler)
+-------------------------
+Nama  : Tapasana
+NIM   : 2200018142
+Nilai : 60.0
+Hasil : TIDAK LULUS (Beasiswa)
+-------------------------
+Nama  : Sultan Mu'amal Khair
+NIM   : 220001831
+Nilai : 75.0
+Hasil : LULUS (Transfer)
+-------------------------
